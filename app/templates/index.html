@@ -3,13 +3,15 @@
 <head>
     <meta charset="utf-8" />
     <title>RAG Gemini Assistant</title>
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', path='favicon.ico') }}">
+
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
     <style>
         body { font-family: 'Segoe UI', Arial, sans-serif; max-width: 850px; margin: 20px auto; background: #f0f2f5; color: #1c1e21; }
         .container { background: white; padding: 25px; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.1); }
         
         /* Chat Window */
-        #chatWindow { height: 450px; overflow-y: auto; border: 1px solid #ddd; padding: 20px; margin-bottom: 20px; border-radius: 10px; background: #ffffff; display: flex; flex-direction: column; }
+        #chatWindow { height: 850px; overflow-y: auto; border: 1px solid #ddd; padding: 20px; margin-bottom: 20px; border-radius: 10px; background: #ffffff; display: flex; flex-direction: column; }
         .msg-row { display: flex; flex-direction: column; margin-bottom: 20px; width: 100%; }
         .bubble { padding: 14px 18px; border-radius: 15px; max-width: 85%; line-height: 1.6; font-size: 15px; }
         
